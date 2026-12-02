@@ -1,0 +1,8 @@
+__pycache__/
+.venv/
+.download-venv/
+cache/
+cache-512/
+torch-cache/
+data/
+runs/

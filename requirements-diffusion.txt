@@ -1,0 +1,7 @@
+# Install a Volta-compatible CUDA build of PyTorch and torchvision separately.
+accelerate>=1.2,<2
+diffusers>=0.35,<1
+numpy>=1.26,<3
+pillow>=10,<13
+safetensors>=0.4.3,<1
+transformers>=4.57.6,<5
